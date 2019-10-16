@@ -1,0 +1,1 @@
+I want to be able to write expressions, simplify them, determine whether two expressions are equivalent, determine if an expression is satisfiable, put an expression in 3CNF, and do all this in a convenient interactive way.
