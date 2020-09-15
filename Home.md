@@ -5,3 +5,5 @@ This wiki is a collection of code _design_ challenges. This is not like Project 
 Sometimes a code library is appropriate, sometimes a script, sometimes a proper CLI utility, sometimes a proper GUI utility, sometimes a network service. The prompt may be wrong about what it thinks it wants. The prompt may be impossible. You have to _design software to address a desire_, not a requirements spec.
 
 GLHF
+
+**Have a new problem or a new solution? Create a new page!**
