@@ -1,0 +1,1 @@
+Make a simple virtual machine and associated machine language. Create a display (browser, command-line, whatever) where you can see the registers and computations performed step by step. This could be used as an education tool, for example. Or to debug machine code.
