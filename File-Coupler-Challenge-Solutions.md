@@ -1,1 +1,0 @@
-Put your ideas and sketches and repository links to the [[File Coupler Challenge]] here.
